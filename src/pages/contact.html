@@ -1,0 +1,36 @@
+<section class="hero">
+  <div class="wrap pagehead">
+    <p class="eyebrow">Contact</p>
+    <h1>Start a conversation.</h1>
+    <p class="lead">Tell me who you are and what you are working on. Your message goes only to Nathan.</p>
+  </div>
+</section>
+<!--body-->
+<section class="band">
+  <div class="wrap split lean">
+    <div>
+      <p class="eyebrow">What happens next</p>
+      <ol class="steps" style="grid-template-columns:1fr">
+        <li><strong>You write</strong>Nathan reads every message himself.</li>
+        <li><strong>He replies</strong>By email, usually within a few days.</li>
+        <li><strong>You talk</strong>If there is a fit, you set a time for a conversation.</li>
+      </ol>
+      <p class="side-note" style="margin-top:30px">Prefer email? Write to <a class="link" href="mailto:nathan@impactleadershipco.com">nathan@impactleadershipco.com</a>.</p>
+      <p class="side-note">For speaking and media, visit <a class="link" href="https://drntichenor.com">drntichenor.com</a>.</p>
+    </div>
+    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate@@formlive>
+      <input type="hidden" name="access_key" value="@@formkey">
+      <input type="hidden" name="subject" value="New message from impactleadershipco.com">
+      <input type="hidden" name="from_name" value="Impact Leadership Co. website">
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <fieldset>
+        <legend>Your message</legend>
+        <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field full"><label for="c-role">Role and organization</label><input id="c-role" name="role" type="text" autocomplete="organization-title"></div>
+        <div class="field full"><label for="c-message">What are you working on, and how can I help?</label><textarea id="c-message" name="message" required></textarea></div>
+      </fieldset>
+      <div class="formfoot"><button class="btn btn-primary" type="submit">Send message</button><p class="form-status" id="form-status" role="status" aria-live="polite">@@formnote</p></div>
+    </form>
+  </div>
+</section>
